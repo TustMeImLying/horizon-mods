@@ -3,9 +3,11 @@ kind = "native-mod"
 name = "Mo' Creatures for Horizon"
 summary = "An unofficial port bringing wildlife, aquatic creatures, mounts and monsters to Horizon 26.3."
 description = """
-An unofficial native Horizon port of DrZhark's Mo' Creatures, based in part on Mo' Creatures Extended. The 289 living mob and form IDs include variants and alternate forms. Standalone uses the default spawn weights; All The Vibes is not required.
+An unofficial native Horizon port of [DrZhark's Mo' Creatures](https://www.curseforge.com/minecraft/mc-mods/mo-creatures), based in part on [Mo' Creatures Extended](https://github.com/Elite-Modding-Team/MoCreaturesExtended/tree/d98aa8773c25026e404421168d5e53280aef2ba6). The 289 living mob and form IDs include variants and alternate forms. Standalone uses the default spawn weights; All The Vibes is not required.
+
 
 Targets the exact Horizon 26.3 engine revision 8f83e5c85ae3b9a117f742e8d91170c5c9080a06. The package contains native source for the matching SDK, not a Java mod JAR. Native code runs with your permissions.
+
 
 [Ten in-game screenshots and the roster](https://github.com/TustMeImLying/mocreatures-horizon/tree/v0.11.0/gallery). The source includes upstream credits, GPLv3 and the separate CC BY 4.0 notice. See the release notes for test coverage and known differences.
 """
@@ -16,6 +18,7 @@ license = "GPL-3.0-only AND CC-BY-4.0"
 source = "https://github.com/TustMeImLying/mocreatures-horizon"
 categories = ["mobs"]
 tags = ["wildlife", "animals", "mounts"]
+
 
 [[versions]]
 version = "0.11.0"
