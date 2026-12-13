@@ -18,6 +18,7 @@ license = "GPL-3.0-only AND CC-BY-4.0"
 source = "https://github.com/TustMeImLying/mocreatures-horizon"
 categories = ["mobs"]
 tags = ["wildlife", "animals", "mounts"]
+icon = "icons/mocreatures_horizon.png"
 
 
 [[versions]]
