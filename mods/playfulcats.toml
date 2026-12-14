@@ -20,9 +20,9 @@ icon = "icons/playfulcats.png"
 screenshots = ["screenshots/playfulcats/original-showcase.jpg"]
 
 [[versions]]
-version = "1.0.0+survival.2"
+version = "1.0.1"
 published = "2026-12-14"
 game = "26.3"
-file = "playfulcats-1.0.0-survival.2.hmod"
-sha256 = "90b7695b00fab2ecc1f71f60f0b90dae94d1f699ec7b7c15294d036d386bf9c8"
+file = "playfulcats-1.0.1.hmod"
+sha256 = "62dcff4dff0ba4dad05a913770171e48735081ecc8e83a5cfec12d5424e57e08"
 changelog = "First catalog release candidate. Cat and kitten play, grooming, and dropped-wool interactions."
