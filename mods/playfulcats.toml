@@ -20,6 +20,14 @@ icon = "icons/playfulcats.png"
 screenshots = ["screenshots/playfulcats/original-showcase.jpg"]
 
 [[versions]]
+version = "1.0.2"
+published = "2026-12-16"
+game = "26.3"
+file = "playfulcats-1.0.2.hmod"
+sha256 = "c184d920086c030f0d3f06df6ef4c31891ffa08e37ffb6743d4ac078aebe1828"
+changelog = "Support the December 13 Horizon Nightly (7ec3f5b); retain the previous build as a separate download."
+
+[[versions]]
 version = "1.0.1"
 published = "2026-12-14"
 game = "26.3"
